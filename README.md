@@ -18,17 +18,17 @@ The data below is the machine-readable update manifest. Parts are immutable; ver
       "status": "success",
       "platform": "windows",
       "channel": "chain-test",
-      "version_code": 107526,
-      "bytes": 58377692,
-      "sha256": "ab8c523cfd611a27b838ef783e337751f3da63fda8417b39838d95de4b6d18e5",
+      "version_code": 107527,
+      "bytes": 58376719,
+      "sha256": "1fd2b7400bae76d75871d6e70ec02b19990d3ee5e23ad5d91b938d508fb7b775",
       "parts": [
         {
-          "path": "builds/47607140836-1/windows/part-001",
-          "bytes": 58377692,
-          "sha256": "ab8c523cfd611a27b838ef783e337751f3da63fda8417b39838d95de4b6d18e5"
+          "path": "builds/47611911595-1/windows/part-001",
+          "bytes": 58376719,
+          "sha256": "1fd2b7400bae76d75871d6e70ec02b19990d3ee5e23ad5d91b938d508fb7b775"
         }
       ],
-      "version_name": "0.17.11-chain-test-105941",
+      "version_name": "0.17.11-chain-test-105942",
       "package": ""
     },
     "android": {
@@ -36,17 +36,17 @@ The data below is the machine-readable update manifest. Parts are immutable; ver
       "status": "success",
       "platform": "android",
       "channel": "chain-test",
-      "version_code": 107526,
+      "version_code": 107527,
       "bytes": 14852539,
-      "sha256": "340c8b5c5ec2e4b9f61e06f29a96d9a909c4d041cdca38ccc5ba80d3c8d58714",
+      "sha256": "b0972b2942a65daad700c4b7bba54e6973a215be7773a2931a8cb302880db5cf",
       "parts": [
         {
-          "path": "builds/47607140836-1/android/part-001",
+          "path": "builds/47611911595-1/android/part-001",
           "bytes": 14852539,
-          "sha256": "340c8b5c5ec2e4b9f61e06f29a96d9a909c4d041cdca38ccc5ba80d3c8d58714"
+          "sha256": "b0972b2942a65daad700c4b7bba54e6973a215be7773a2931a8cb302880db5cf"
         }
       ],
-      "version_name": "0.17.11-chain-test-105941",
+      "version_name": "0.17.11-chain-test-105942",
       "package": "net.easyminer.app.chaintest"
     },
     "android8plus": {
@@ -54,17 +54,17 @@ The data below is the machine-readable update manifest. Parts are immutable; ver
       "status": "success",
       "platform": "android8plus",
       "channel": "chain-test",
-      "version_code": 107526,
-      "bytes": 13869691,
-      "sha256": "7a3b4de13d94f705b49182a8ed65992bebe3c9880203e4d07ff0d7b88cf90628",
+      "version_code": 107527,
+      "bytes": 13869695,
+      "sha256": "935934d25b84e2e7c1a9a347c6492e60e0d896be4974694d57bb4525050bcd5a",
       "parts": [
         {
-          "path": "builds/47607140836-1/android8plus/part-001",
-          "bytes": 13869691,
-          "sha256": "7a3b4de13d94f705b49182a8ed65992bebe3c9880203e4d07ff0d7b88cf90628"
+          "path": "builds/47611911595-1/android8plus/part-001",
+          "bytes": 13869695,
+          "sha256": "935934d25b84e2e7c1a9a347c6492e60e0d896be4974694d57bb4525050bcd5a"
         }
       ],
-      "version_name": "0.17.11-chain-test-105941",
+      "version_name": "0.17.11-chain-test-105942",
       "package": "net.easyminer.app.chaintest"
     }
   }
