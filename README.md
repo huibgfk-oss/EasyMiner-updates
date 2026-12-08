@@ -18,17 +18,17 @@ The data below is the machine-readable update manifest. Parts are immutable; ver
       "status": "success",
       "platform": "windows",
       "channel": "chain-test",
-      "version_code": 107537,
-      "bytes": 58439644,
-      "sha256": "b58ddee9c376c65b5820dea5cac315455581c4d2f846e64877c3d133b013b939",
+      "version_code": 107544,
+      "bytes": 59090944,
+      "sha256": "5424da7391944364500f010e7660b899ef7f3d9dd2dceb281b6d4f7d68651dc5",
       "parts": [
         {
-          "path": "builds/47753545331-1/windows/part-001",
-          "bytes": 58439644,
-          "sha256": "b58ddee9c376c65b5820dea5cac315455581c4d2f846e64877c3d133b013b939"
+          "path": "builds/48078979835-1/windows/part-001",
+          "bytes": 59090944,
+          "sha256": "5424da7391944364500f010e7660b899ef7f3d9dd2dceb281b6d4f7d68651dc5"
         }
       ],
-      "version_name": "0.17.11-chain-test-105952",
+      "version_name": "0.17.11-chain-test-105957-official-onedir",
       "package": ""
     },
     "android": {
