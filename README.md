@@ -36,17 +36,17 @@ The data below is the machine-readable update manifest. Parts are immutable; ver
       "status": "success",
       "platform": "android",
       "channel": "chain-test",
-      "version_code": 107562,
-      "bytes": 18701418,
-      "sha256": "76fd65f48ee7889ad9a1863f8da267c553233e2f21beef641b056ffe580b4fd2",
+      "version_code": 107566,
+      "bytes": 18701426,
+      "sha256": "1b75f0f477f3a78dc68b96f4912b8fea22168dd0ab1433d27ee9696c0d653be1",
       "parts": [
         {
-          "path": "builds/49647965271-1/android/part-001",
-          "bytes": 18701418,
-          "sha256": "76fd65f48ee7889ad9a1863f8da267c553233e2f21beef641b056ffe580b4fd2"
+          "path": "builds/49745931606-1/android/part-001",
+          "bytes": 18701426,
+          "sha256": "1b75f0f477f3a78dc68b96f4912b8fea22168dd0ab1433d27ee9696c0d653be1"
         }
       ],
-      "version_name": "0.17.11-chain-test-105976-web-update",
+      "version_name": "0.17.11-chain-test-105980-recovery-ui-tx-guard",
       "package": "net.easyminer.app.chaintest"
     },
     "android8plus": {
@@ -54,17 +54,17 @@ The data below is the machine-readable update manifest. Parts are immutable; ver
       "status": "success",
       "platform": "android8plus",
       "channel": "chain-test",
-      "version_code": 107562,
-      "bytes": 18701418,
-      "sha256": "76fd65f48ee7889ad9a1863f8da267c553233e2f21beef641b056ffe580b4fd2",
+      "version_code": 107566,
+      "bytes": 18701426,
+      "sha256": "1b75f0f477f3a78dc68b96f4912b8fea22168dd0ab1433d27ee9696c0d653be1",
       "parts": [
         {
-          "path": "builds/49647965271-1/android8plus/part-001",
-          "bytes": 18701418,
-          "sha256": "76fd65f48ee7889ad9a1863f8da267c553233e2f21beef641b056ffe580b4fd2"
+          "path": "builds/49745931606-1/android8plus/part-001",
+          "bytes": 18701426,
+          "sha256": "1b75f0f477f3a78dc68b96f4912b8fea22168dd0ab1433d27ee9696c0d653be1"
         }
       ],
-      "version_name": "0.17.11-chain-test-105976-web-update",
+      "version_name": "0.17.11-chain-test-105980-recovery-ui-tx-guard",
       "package": "net.easyminer.app.chaintest"
     }
   }
