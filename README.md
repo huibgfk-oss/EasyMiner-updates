@@ -36,17 +36,17 @@ The data below is the machine-readable update manifest. Parts are immutable; ver
       "status": "success",
       "platform": "android",
       "channel": "chain-test",
-      "version_code": 107566,
+      "version_code": 107570,
       "bytes": 18701426,
-      "sha256": "1b75f0f477f3a78dc68b96f4912b8fea22168dd0ab1433d27ee9696c0d653be1",
+      "sha256": "56c66542899376fccf2c1dbcfcbe87ea403c20854f2832693e369eb64611e361",
       "parts": [
         {
-          "path": "builds/49745931606-1/android/part-001",
+          "path": "builds/49822243954-1/android/part-001",
           "bytes": 18701426,
-          "sha256": "1b75f0f477f3a78dc68b96f4912b8fea22168dd0ab1433d27ee9696c0d653be1"
+          "sha256": "56c66542899376fccf2c1dbcfcbe87ea403c20854f2832693e369eb64611e361"
         }
       ],
-      "version_name": "0.17.11-chain-test-105980-recovery-ui-tx-guard",
+      "version_name": "0.17.11-chain-test-105984-cursor-window-fix",
       "package": "net.easyminer.app.chaintest"
     },
     "android8plus": {
@@ -54,17 +54,17 @@ The data below is the machine-readable update manifest. Parts are immutable; ver
       "status": "success",
       "platform": "android8plus",
       "channel": "chain-test",
-      "version_code": 107566,
+      "version_code": 107570,
       "bytes": 18701426,
-      "sha256": "1b75f0f477f3a78dc68b96f4912b8fea22168dd0ab1433d27ee9696c0d653be1",
+      "sha256": "56c66542899376fccf2c1dbcfcbe87ea403c20854f2832693e369eb64611e361",
       "parts": [
         {
-          "path": "builds/49745931606-1/android8plus/part-001",
+          "path": "builds/49822243954-1/android8plus/part-001",
           "bytes": 18701426,
-          "sha256": "1b75f0f477f3a78dc68b96f4912b8fea22168dd0ab1433d27ee9696c0d653be1"
+          "sha256": "56c66542899376fccf2c1dbcfcbe87ea403c20854f2832693e369eb64611e361"
         }
       ],
-      "version_name": "0.17.11-chain-test-105980-recovery-ui-tx-guard",
+      "version_name": "0.17.11-chain-test-105984-cursor-window-fix",
       "package": "net.easyminer.app.chaintest"
     }
   }
