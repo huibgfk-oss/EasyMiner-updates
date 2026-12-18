@@ -36,36 +36,42 @@ The data below is the machine-readable update manifest. Parts are immutable; ver
       "status": "success",
       "platform": "android",
       "channel": "chain-test",
-      "version_code": 107570,
-      "bytes": 18701426,
-      "sha256": "56c66542899376fccf2c1dbcfcbe87ea403c20854f2832693e369eb64611e361",
+      "package": "net.easyminer.app.chaintest",
+      "version_code": 107581,
+      "version_name": "0.17.11-chain-test-105995-network-compact",
+      "bytes": 18734182,
+      "sha256": "04a642f45bd072204cdbec2688b68762628f4f995dfc7edbc13be64a0b8133ba",
       "parts": [
         {
-          "path": "builds/49822243954-1/android/part-001",
-          "bytes": 18701426,
-          "sha256": "56c66542899376fccf2c1dbcfcbe87ea403c20854f2832693e369eb64611e361"
+          "path": "builds/900000000000010-1/android/part-001",
+          "bytes": 18734182,
+          "sha256": "04a642f45bd072204cdbec2688b68762628f4f995dfc7edbc13be64a0b8133ba"
         }
-      ],
-      "version_name": "0.17.11-chain-test-105984-cursor-window-fix",
-      "package": "net.easyminer.app.chaintest"
+      ]
     },
     "android8plus": {
       "schema": 1,
       "status": "success",
       "platform": "android8plus",
       "channel": "chain-test",
-      "version_code": 107570,
-      "bytes": 18701426,
-      "sha256": "56c66542899376fccf2c1dbcfcbe87ea403c20854f2832693e369eb64611e361",
+      "package": "net.easyminer.app.chaintest",
+      "version_code": 107581,
+      "version_name": "0.17.11-chain-test-105995-network-compact",
+      "bytes": 18734182,
+      "sha256": "04a642f45bd072204cdbec2688b68762628f4f995dfc7edbc13be64a0b8133ba",
       "parts": [
         {
-          "path": "builds/49822243954-1/android8plus/part-001",
-          "bytes": 18701426,
-          "sha256": "56c66542899376fccf2c1dbcfcbe87ea403c20854f2832693e369eb64611e361"
+          "path": "builds/900000000000010-1/android8plus/part-001",
+          "bytes": 18734182,
+          "sha256": "04a642f45bd072204cdbec2688b68762628f4f995dfc7edbc13be64a0b8133ba"
         }
       ],
-      "version_name": "0.17.11-chain-test-105984-cursor-window-fix",
-      "package": "net.easyminer.app.chaintest"
+      "direct_apk": {
+        "tag": "android8plus-107581-04a642f45bd0",
+        "filename": "EasyMiner-testnet-107581.apk",
+        "bytes": 18734182,
+        "sha256": "04a642f45bd072204cdbec2688b68762628f4f995dfc7edbc13be64a0b8133ba"
+      }
     }
   }
 }
