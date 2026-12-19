@@ -37,23 +37,16 @@ The data below is the machine-readable update manifest. Parts are immutable; ver
       "platform": "android",
       "channel": "chain-test",
       "package": "net.easyminer.app.chaintest",
-      "version_code": 107589,
-      "version_name": "0.17.11-chain-test-106003-emerald-glass-refinement",
+      "version_code": 107590,
+      "version_name": "0.17.11-chain-test-106004-fix1-emerald-updater",
       "bytes": 18750674,
-      "sha256": "bd4990946eb60c2d57b7d6ef7f7c64ce20f1db2b10f00b677e5154553f83b86d",
+      "sha256": "043b85b9e26c7a83c381143ce97ac1d8e3b468bc45ff4dadae0f2892922521d6",
       "parts": [
         {
-          "path": "builds/900000000000021-1/android/part-001",
+          "path": "builds/900000000000024-1/android/part-001",
           "bytes": 18750674,
-          "sha256": "bd4990946eb60c2d57b7d6ef7f7c64ce20f1db2b10f00b677e5154553f83b86d"
+          "sha256": "043b85b9e26c7a83c381143ce97ac1d8e3b468bc45ff4dadae0f2892922521d6"
         }
-      ],
-      "changelog": [
-        "Improved update window",
-        "Improved chat keyboard handling",
-        "Send messages with Enter",
-        "Simplified APK filename",
-        "Download completion instructions"
       ]
     },
     "android8plus": {
@@ -62,30 +55,23 @@ The data below is the machine-readable update manifest. Parts are immutable; ver
       "platform": "android8plus",
       "channel": "chain-test",
       "package": "net.easyminer.app.chaintest",
-      "version_code": 107589,
-      "version_name": "0.17.11-chain-test-106003-emerald-glass-refinement",
+      "version_code": 107590,
+      "version_name": "0.17.11-chain-test-106004-fix1-emerald-updater",
       "bytes": 18750674,
-      "sha256": "bd4990946eb60c2d57b7d6ef7f7c64ce20f1db2b10f00b677e5154553f83b86d",
+      "sha256": "043b85b9e26c7a83c381143ce97ac1d8e3b468bc45ff4dadae0f2892922521d6",
       "parts": [
         {
-          "path": "builds/900000000000021-1/android8plus/part-001",
+          "path": "builds/900000000000024-1/android8plus/part-001",
           "bytes": 18750674,
-          "sha256": "bd4990946eb60c2d57b7d6ef7f7c64ce20f1db2b10f00b677e5154553f83b86d"
+          "sha256": "043b85b9e26c7a83c381143ce97ac1d8e3b468bc45ff4dadae0f2892922521d6"
         }
       ],
       "direct_apk": {
-        "tag": "android8plus-107589-bd4990946eb6",
-        "filename": "EasyMiner-testnet-107589.apk",
+        "tag": "android8plus-107590-043b85b9e26c",
+        "filename": "EasyMiner-testnet-107590.apk",
         "bytes": 18750674,
-        "sha256": "bd4990946eb60c2d57b7d6ef7f7c64ce20f1db2b10f00b677e5154553f83b86d"
-      },
-      "changelog": [
-        "Improved update window",
-        "Improved chat keyboard handling",
-        "Send messages with Enter",
-        "Simplified APK filename",
-        "Download completion instructions"
-      ]
+        "sha256": "043b85b9e26c7a83c381143ce97ac1d8e3b468bc45ff4dadae0f2892922521d6"
+      }
     }
   }
 }
