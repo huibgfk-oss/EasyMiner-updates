@@ -37,15 +37,15 @@ The data below is the machine-readable update manifest. Parts are immutable; ver
       "platform": "android",
       "channel": "chain-test",
       "package": "net.easyminer.app.chaintest",
-      "version_code": 107587,
-      "version_name": "0.17.11-chain-test-106001-compact-updater",
-      "bytes": 18750630,
-      "sha256": "1d0db5cac9a94d5f2edd09e2aee1d3ee44166f27e9ba1077f232284325fe981c",
+      "version_code": 107588,
+      "version_name": "0.17.11-chain-test-106002-emerald-glass-ui",
+      "bytes": 18750646,
+      "sha256": "5f99c924b45e6620866918752a8e6d7ab50743003deb696a15d92b64e3262d03",
       "parts": [
         {
-          "path": "builds/900000000000019-1/android/part-001",
-          "bytes": 18750630,
-          "sha256": "1d0db5cac9a94d5f2edd09e2aee1d3ee44166f27e9ba1077f232284325fe981c"
+          "path": "builds/900000000000020-1/android/part-001",
+          "bytes": 18750646,
+          "sha256": "5f99c924b45e6620866918752a8e6d7ab50743003deb696a15d92b64e3262d03"
         }
       ]
     },
@@ -55,22 +55,22 @@ The data below is the machine-readable update manifest. Parts are immutable; ver
       "platform": "android8plus",
       "channel": "chain-test",
       "package": "net.easyminer.app.chaintest",
-      "version_code": 107587,
-      "version_name": "0.17.11-chain-test-106001-compact-updater",
-      "bytes": 18750630,
-      "sha256": "1d0db5cac9a94d5f2edd09e2aee1d3ee44166f27e9ba1077f232284325fe981c",
+      "version_code": 107588,
+      "version_name": "0.17.11-chain-test-106002-emerald-glass-ui",
+      "bytes": 18750646,
+      "sha256": "5f99c924b45e6620866918752a8e6d7ab50743003deb696a15d92b64e3262d03",
       "parts": [
         {
-          "path": "builds/900000000000019-1/android8plus/part-001",
-          "bytes": 18750630,
-          "sha256": "1d0db5cac9a94d5f2edd09e2aee1d3ee44166f27e9ba1077f232284325fe981c"
+          "path": "builds/900000000000020-1/android8plus/part-001",
+          "bytes": 18750646,
+          "sha256": "5f99c924b45e6620866918752a8e6d7ab50743003deb696a15d92b64e3262d03"
         }
       ],
       "direct_apk": {
-        "tag": "android8plus-107587-1d0db5cac9a9",
-        "filename": "EasyMiner-testnet-107587.apk",
-        "bytes": 18750630,
-        "sha256": "1d0db5cac9a94d5f2edd09e2aee1d3ee44166f27e9ba1077f232284325fe981c"
+        "tag": "android8plus-107588-5f99c924b45e",
+        "filename": "EasyMiner-testnet-107588.apk",
+        "bytes": 18750646,
+        "sha256": "5f99c924b45e6620866918752a8e6d7ab50743003deb696a15d92b64e3262d03"
       }
     }
   }
