@@ -37,24 +37,23 @@ The data below is the machine-readable update manifest. Parts are immutable; ver
       "platform": "android",
       "channel": "chain-test",
       "package": "net.easyminer.app.chaintest",
-      "version_code": 107595,
-      "version_name": "0.17.11-chain-test-106009-mining-recovery",
-      "bytes": 18750666,
-      "sha256": "0a4df45144ac2a098688cf1d8493eff0c8a25c31506f6069b77abeaf634ba6c2",
+      "version_code": 107596,
+      "version_name": "0.17.11-chain-test-106010-blockchain-storage-logging-stability",
+      "bytes": 18750686,
+      "sha256": "e187a06d75f9ad4e907097588e69c87e27935a24c91395275f8bf9c46115dda3",
       "parts": [
         {
-          "path": "builds/900000000000029-1/android/part-001",
-          "bytes": 18750666,
-          "sha256": "0a4df45144ac2a098688cf1d8493eff0c8a25c31506f6069b77abeaf634ba6c2"
+          "path": "builds/900000000000030-1/android/part-001",
+          "bytes": 18750686,
+          "sha256": "e187a06d75f9ad4e907097588e69c87e27935a24c91395275f8bf9c46115dda3"
         }
       ],
       "changelog": [
-        "Candidate stage 1: bounded replay of verified pending transaction proofs",
-        "Wallet RPC timeout increased to 10 seconds",
-        "Unmatched RPC responses distinguished from peer mismatches",
-        "DTS not activated; not for public release",
-        "Verify self-certifying Android reward signers for known native blocks without requiring a direct connection",
-        "Use locally accepted block metadata when signing reward confirmations"
+        "SQLite storage, rollback, single writer and WAL stability",
+        "Bounded rotating logs and verified streaming diagnostic ZIP",
+        "Signed ECO reward recovery and bounded QUIC blockchain synchronization",
+        "Stage 7: recovery sync guard, gzip diagnostics, v3 interoperability and payload accounting",
+        "DTS remains disabled; Android build and device validation required"
       ]
     },
     "android8plus": {
@@ -63,30 +62,29 @@ The data below is the machine-readable update manifest. Parts are immutable; ver
       "platform": "android8plus",
       "channel": "chain-test",
       "package": "net.easyminer.app.chaintest",
-      "version_code": 107595,
-      "version_name": "0.17.11-chain-test-106009-mining-recovery",
-      "bytes": 18750666,
-      "sha256": "0a4df45144ac2a098688cf1d8493eff0c8a25c31506f6069b77abeaf634ba6c2",
+      "version_code": 107596,
+      "version_name": "0.17.11-chain-test-106010-blockchain-storage-logging-stability",
+      "bytes": 18750686,
+      "sha256": "e187a06d75f9ad4e907097588e69c87e27935a24c91395275f8bf9c46115dda3",
       "parts": [
         {
-          "path": "builds/900000000000029-1/android8plus/part-001",
-          "bytes": 18750666,
-          "sha256": "0a4df45144ac2a098688cf1d8493eff0c8a25c31506f6069b77abeaf634ba6c2"
+          "path": "builds/900000000000030-1/android8plus/part-001",
+          "bytes": 18750686,
+          "sha256": "e187a06d75f9ad4e907097588e69c87e27935a24c91395275f8bf9c46115dda3"
         }
       ],
       "direct_apk": {
-        "tag": "android8plus-107595-0a4df45144ac",
-        "filename": "EasyMiner-testnet-107595.apk",
-        "bytes": 18750666,
-        "sha256": "0a4df45144ac2a098688cf1d8493eff0c8a25c31506f6069b77abeaf634ba6c2"
+        "tag": "android8plus-107596-e187a06d75f9",
+        "filename": "EasyMiner-testnet-107596.apk",
+        "bytes": 18750686,
+        "sha256": "e187a06d75f9ad4e907097588e69c87e27935a24c91395275f8bf9c46115dda3"
       },
       "changelog": [
-        "Candidate stage 1: bounded replay of verified pending transaction proofs",
-        "Wallet RPC timeout increased to 10 seconds",
-        "Unmatched RPC responses distinguished from peer mismatches",
-        "DTS not activated; not for public release",
-        "Verify self-certifying Android reward signers for known native blocks without requiring a direct connection",
-        "Use locally accepted block metadata when signing reward confirmations"
+        "SQLite storage, rollback, single writer and WAL stability",
+        "Bounded rotating logs and verified streaming diagnostic ZIP",
+        "Signed ECO reward recovery and bounded QUIC blockchain synchronization",
+        "Stage 7: recovery sync guard, gzip diagnostics, v3 interoperability and payload accounting",
+        "DTS remains disabled; Android build and device validation required"
       ]
     }
   }
