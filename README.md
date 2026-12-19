@@ -37,16 +37,24 @@ The data below is the machine-readable update manifest. Parts are immutable; ver
       "platform": "android",
       "channel": "chain-test",
       "package": "net.easyminer.app.chaintest",
-      "version_code": 107591,
-      "version_name": "0.17.11-chain-test-106005-native-updater-cpu",
+      "version_code": 107592,
+      "version_name": "0.17.11-chain-test-106006-updater-refinement",
       "bytes": 18750666,
-      "sha256": "0b5791f155aa642fd23d700f35bbf0fe71e49610d6d434addeacb75b0eb99097",
+      "sha256": "56f53bb48296ed21764f3861761a2cd62125f81b33f4ca4002f1b764c5adedf5",
       "parts": [
         {
-          "path": "builds/900000000000025-1/android/part-001",
+          "path": "builds/900000000000026-1/android/part-001",
           "bytes": 18750666,
-          "sha256": "0b5791f155aa642fd23d700f35bbf0fe71e49610d6d434addeacb75b0eb99097"
+          "sha256": "56f53bb48296ed21764f3861761a2cd62125f81b33f4ca4002f1b764c5adedf5"
         }
+      ],
+      "changelog": [
+        "Build-specific APK filenames with collision protection",
+        "Compact Emerald update form",
+        "Side-by-side installed and available build numbers",
+        "VersionCode in technical details",
+        "Clear disabled download button state",
+        "Collapsible release notes"
       ]
     },
     "android8plus": {
@@ -55,23 +63,31 @@ The data below is the machine-readable update manifest. Parts are immutable; ver
       "platform": "android8plus",
       "channel": "chain-test",
       "package": "net.easyminer.app.chaintest",
-      "version_code": 107591,
-      "version_name": "0.17.11-chain-test-106005-native-updater-cpu",
+      "version_code": 107592,
+      "version_name": "0.17.11-chain-test-106006-updater-refinement",
       "bytes": 18750666,
-      "sha256": "0b5791f155aa642fd23d700f35bbf0fe71e49610d6d434addeacb75b0eb99097",
+      "sha256": "56f53bb48296ed21764f3861761a2cd62125f81b33f4ca4002f1b764c5adedf5",
       "parts": [
         {
-          "path": "builds/900000000000025-1/android8plus/part-001",
+          "path": "builds/900000000000026-1/android8plus/part-001",
           "bytes": 18750666,
-          "sha256": "0b5791f155aa642fd23d700f35bbf0fe71e49610d6d434addeacb75b0eb99097"
+          "sha256": "56f53bb48296ed21764f3861761a2cd62125f81b33f4ca4002f1b764c5adedf5"
         }
       ],
       "direct_apk": {
-        "tag": "android8plus-107591-0b5791f155aa",
-        "filename": "EasyMiner-testnet-107591.apk",
+        "tag": "android8plus-107592-56f53bb48296",
+        "filename": "EasyMiner-testnet-107592.apk",
         "bytes": 18750666,
-        "sha256": "0b5791f155aa642fd23d700f35bbf0fe71e49610d6d434addeacb75b0eb99097"
-      }
+        "sha256": "56f53bb48296ed21764f3861761a2cd62125f81b33f4ca4002f1b764c5adedf5"
+      },
+      "changelog": [
+        "Build-specific APK filenames with collision protection",
+        "Compact Emerald update form",
+        "Side-by-side installed and available build numbers",
+        "VersionCode in technical details",
+        "Clear disabled download button state",
+        "Collapsible release notes"
+      ]
     }
   }
 }
