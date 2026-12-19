@@ -37,21 +37,21 @@ The data below is the machine-readable update manifest. Parts are immutable; ver
       "platform": "android",
       "channel": "chain-test",
       "package": "net.easyminer.app.chaintest",
-      "version_code": 107593,
-      "version_name": "0.17.11-chain-test-106007-notifications",
-      "bytes": 18750662,
-      "sha256": "0ba67fb2e837afcb39b6b5edb1ace4a7dc7e8f8c648219d825c498a42d69d03a",
+      "version_code": 107594,
+      "version_name": "0.17.11-chain-test-106008-notification-energy",
+      "bytes": 18750674,
+      "sha256": "7e28c00f034a511da7c71758899cde67e2d69eee3bb55f23f2f4b1b14f446c0d",
       "parts": [
         {
-          "path": "builds/900000000000027-1/android/part-001",
-          "bytes": 18750662,
-          "sha256": "0ba67fb2e837afcb39b6b5edb1ace4a7dc7e8f8c648219d825c498a42d69d03a"
+          "path": "builds/900000000000028-1/android/part-001",
+          "bytes": 18750674,
+          "sha256": "7e28c00f034a511da7c71758899cde67e2d69eee3bb55f23f2f4b1b14f446c0d"
         }
       ],
       "changelog": [
-        "Refresh P2P notification with peer count, mining state and wallet balance",
-        "Incoming chat notifications with sender and conversation shortcut",
-        "Confirmed incoming ECO notifications in background"
+        "Mining hashrate in P2P notification every five seconds",
+        "Update availability notification",
+        "Allow mining while charging setting; thermal safeguards retained"
       ]
     },
     "android8plus": {
@@ -60,27 +60,27 @@ The data below is the machine-readable update manifest. Parts are immutable; ver
       "platform": "android8plus",
       "channel": "chain-test",
       "package": "net.easyminer.app.chaintest",
-      "version_code": 107593,
-      "version_name": "0.17.11-chain-test-106007-notifications",
-      "bytes": 18750662,
-      "sha256": "0ba67fb2e837afcb39b6b5edb1ace4a7dc7e8f8c648219d825c498a42d69d03a",
+      "version_code": 107594,
+      "version_name": "0.17.11-chain-test-106008-notification-energy",
+      "bytes": 18750674,
+      "sha256": "7e28c00f034a511da7c71758899cde67e2d69eee3bb55f23f2f4b1b14f446c0d",
       "parts": [
         {
-          "path": "builds/900000000000027-1/android8plus/part-001",
-          "bytes": 18750662,
-          "sha256": "0ba67fb2e837afcb39b6b5edb1ace4a7dc7e8f8c648219d825c498a42d69d03a"
+          "path": "builds/900000000000028-1/android8plus/part-001",
+          "bytes": 18750674,
+          "sha256": "7e28c00f034a511da7c71758899cde67e2d69eee3bb55f23f2f4b1b14f446c0d"
         }
       ],
       "direct_apk": {
-        "tag": "android8plus-107593-0ba67fb2e837",
-        "filename": "EasyMiner-testnet-107593.apk",
-        "bytes": 18750662,
-        "sha256": "0ba67fb2e837afcb39b6b5edb1ace4a7dc7e8f8c648219d825c498a42d69d03a"
+        "tag": "android8plus-107594-7e28c00f034a",
+        "filename": "EasyMiner-testnet-107594.apk",
+        "bytes": 18750674,
+        "sha256": "7e28c00f034a511da7c71758899cde67e2d69eee3bb55f23f2f4b1b14f446c0d"
       },
       "changelog": [
-        "Refresh P2P notification with peer count, mining state and wallet balance",
-        "Incoming chat notifications with sender and conversation shortcut",
-        "Confirmed incoming ECO notifications in background"
+        "Mining hashrate in P2P notification every five seconds",
+        "Update availability notification",
+        "Allow mining while charging setting; thermal safeguards retained"
       ]
     }
   }
