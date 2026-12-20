@@ -37,26 +37,23 @@ The data below is the machine-readable update manifest. Parts are immutable; ver
       "platform": "android",
       "channel": "chain-test",
       "package": "net.easyminer.app.chaintest",
-      "version_code": 107597,
-      "version_name": "0.17.11-chain-test-106011-final",
-      "bytes": 18767038,
-      "sha256": "ae0852061bec8fae9145dec617431fb867d7efe9cc8b097770acf46c0aef7d14",
+      "version_code": 107598,
+      "version_name": "0.17.11-chain-test-106012-rollback-no-auto-chain-backup",
+      "bytes": 18750682,
+      "sha256": "7b2fdf670b81c6949a98d84ae5510daf70b05e27ef4967b769b45b48e76c6f3b",
       "parts": [
         {
-          "path": "builds/900000000000032-1/android/part-001",
-          "bytes": 18767038,
-          "sha256": "ae0852061bec8fae9145dec617431fb867d7efe9cc8b097770acf46c0aef7d14"
+          "path": "builds/900000000000034-1/android/part-001",
+          "bytes": 18750682,
+          "sha256": "7b2fdf670b81c6949a98d84ae5510daf70b05e27ef4967b769b45b48e76c6f3b"
         }
       ],
       "changelog": [
-        "Batched proof synchronization",
-        "Indexed blockchain hash lookup",
-        "Compact INV and GET_DATA block relay",
-        "QUIC backpressure and queue optimization",
-        "Optimized SQLite blockchain storage",
-        "Native SQLite database export",
-        "Preserved adaptive synchronization limits",
-        "Legacy peer compatibility"
+        "Based on 106010; automatic blockchain export disabled",
+        "Manual blockchain backup and automatic wallet/profile backup retained",
+        "Existing SQLite WAL and single writer retained",
+        "Limit requested synchronization batches to eight blocks",
+        "Pause QUIC application reads at high water and resume after queue drain"
       ]
     },
     "android8plus": {
@@ -65,32 +62,29 @@ The data below is the machine-readable update manifest. Parts are immutable; ver
       "platform": "android8plus",
       "channel": "chain-test",
       "package": "net.easyminer.app.chaintest",
-      "version_code": 107597,
-      "version_name": "0.17.11-chain-test-106011-final",
-      "bytes": 18767038,
-      "sha256": "ae0852061bec8fae9145dec617431fb867d7efe9cc8b097770acf46c0aef7d14",
+      "version_code": 107598,
+      "version_name": "0.17.11-chain-test-106012-rollback-no-auto-chain-backup",
+      "bytes": 18750682,
+      "sha256": "7b2fdf670b81c6949a98d84ae5510daf70b05e27ef4967b769b45b48e76c6f3b",
       "parts": [
         {
-          "path": "builds/900000000000032-1/android8plus/part-001",
-          "bytes": 18767038,
-          "sha256": "ae0852061bec8fae9145dec617431fb867d7efe9cc8b097770acf46c0aef7d14"
+          "path": "builds/900000000000034-1/android8plus/part-001",
+          "bytes": 18750682,
+          "sha256": "7b2fdf670b81c6949a98d84ae5510daf70b05e27ef4967b769b45b48e76c6f3b"
         }
       ],
       "direct_apk": {
-        "tag": "android8plus-107597-ae0852061bec",
-        "filename": "EasyMiner-testnet-107597.apk",
-        "bytes": 18767038,
-        "sha256": "ae0852061bec8fae9145dec617431fb867d7efe9cc8b097770acf46c0aef7d14"
+        "tag": "android8plus-107598-7b2fdf670b81",
+        "filename": "EasyMiner-testnet-107598.apk",
+        "bytes": 18750682,
+        "sha256": "7b2fdf670b81c6949a98d84ae5510daf70b05e27ef4967b769b45b48e76c6f3b"
       },
       "changelog": [
-        "Batched proof synchronization",
-        "Indexed blockchain hash lookup",
-        "Compact INV and GET_DATA block relay",
-        "QUIC backpressure and queue optimization",
-        "Optimized SQLite blockchain storage",
-        "Native SQLite database export",
-        "Preserved adaptive synchronization limits",
-        "Legacy peer compatibility"
+        "Based on 106010; automatic blockchain export disabled",
+        "Manual blockchain backup and automatic wallet/profile backup retained",
+        "Existing SQLite WAL and single writer retained",
+        "Limit requested synchronization batches to eight blocks",
+        "Pause QUIC application reads at high water and resume after queue drain"
       ]
     }
   }
