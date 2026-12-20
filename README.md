@@ -37,23 +37,26 @@ The data below is the machine-readable update manifest. Parts are immutable; ver
       "platform": "android",
       "channel": "chain-test",
       "package": "net.easyminer.app.chaintest",
-      "version_code": 107596,
-      "version_name": "0.17.11-chain-test-106010-blockchain-storage-logging-stability",
-      "bytes": 18750686,
-      "sha256": "e187a06d75f9ad4e907097588e69c87e27935a24c91395275f8bf9c46115dda3",
+      "version_code": 107597,
+      "version_name": "0.17.11-chain-test-106011-final",
+      "bytes": 18767038,
+      "sha256": "ae0852061bec8fae9145dec617431fb867d7efe9cc8b097770acf46c0aef7d14",
       "parts": [
         {
-          "path": "builds/900000000000030-1/android/part-001",
-          "bytes": 18750686,
-          "sha256": "e187a06d75f9ad4e907097588e69c87e27935a24c91395275f8bf9c46115dda3"
+          "path": "builds/900000000000032-1/android/part-001",
+          "bytes": 18767038,
+          "sha256": "ae0852061bec8fae9145dec617431fb867d7efe9cc8b097770acf46c0aef7d14"
         }
       ],
       "changelog": [
-        "SQLite storage, rollback, single writer and WAL stability",
-        "Bounded rotating logs and verified streaming diagnostic ZIP",
-        "Signed ECO reward recovery and bounded QUIC blockchain synchronization",
-        "Stage 7: recovery sync guard, gzip diagnostics, v3 interoperability and payload accounting",
-        "DTS remains disabled; Android build and device validation required"
+        "Batched proof synchronization",
+        "Indexed blockchain hash lookup",
+        "Compact INV and GET_DATA block relay",
+        "QUIC backpressure and queue optimization",
+        "Optimized SQLite blockchain storage",
+        "Native SQLite database export",
+        "Preserved adaptive synchronization limits",
+        "Legacy peer compatibility"
       ]
     },
     "android8plus": {
@@ -62,29 +65,32 @@ The data below is the machine-readable update manifest. Parts are immutable; ver
       "platform": "android8plus",
       "channel": "chain-test",
       "package": "net.easyminer.app.chaintest",
-      "version_code": 107596,
-      "version_name": "0.17.11-chain-test-106010-blockchain-storage-logging-stability",
-      "bytes": 18750686,
-      "sha256": "e187a06d75f9ad4e907097588e69c87e27935a24c91395275f8bf9c46115dda3",
+      "version_code": 107597,
+      "version_name": "0.17.11-chain-test-106011-final",
+      "bytes": 18767038,
+      "sha256": "ae0852061bec8fae9145dec617431fb867d7efe9cc8b097770acf46c0aef7d14",
       "parts": [
         {
-          "path": "builds/900000000000030-1/android8plus/part-001",
-          "bytes": 18750686,
-          "sha256": "e187a06d75f9ad4e907097588e69c87e27935a24c91395275f8bf9c46115dda3"
+          "path": "builds/900000000000032-1/android8plus/part-001",
+          "bytes": 18767038,
+          "sha256": "ae0852061bec8fae9145dec617431fb867d7efe9cc8b097770acf46c0aef7d14"
         }
       ],
       "direct_apk": {
-        "tag": "android8plus-107596-e187a06d75f9",
-        "filename": "EasyMiner-testnet-107596.apk",
-        "bytes": 18750686,
-        "sha256": "e187a06d75f9ad4e907097588e69c87e27935a24c91395275f8bf9c46115dda3"
+        "tag": "android8plus-107597-ae0852061bec",
+        "filename": "EasyMiner-testnet-107597.apk",
+        "bytes": 18767038,
+        "sha256": "ae0852061bec8fae9145dec617431fb867d7efe9cc8b097770acf46c0aef7d14"
       },
       "changelog": [
-        "SQLite storage, rollback, single writer and WAL stability",
-        "Bounded rotating logs and verified streaming diagnostic ZIP",
-        "Signed ECO reward recovery and bounded QUIC blockchain synchronization",
-        "Stage 7: recovery sync guard, gzip diagnostics, v3 interoperability and payload accounting",
-        "DTS remains disabled; Android build and device validation required"
+        "Batched proof synchronization",
+        "Indexed blockchain hash lookup",
+        "Compact INV and GET_DATA block relay",
+        "QUIC backpressure and queue optimization",
+        "Optimized SQLite blockchain storage",
+        "Native SQLite database export",
+        "Preserved adaptive synchronization limits",
+        "Legacy peer compatibility"
       ]
     }
   }
