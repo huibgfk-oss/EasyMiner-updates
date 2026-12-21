@@ -87,6 +87,11 @@ The data below is the machine-readable update manifest. Parts are immutable; ver
         "Pause QUIC application reads at high water and resume after queue drain"
       ]
     }
+  },
+  "network_notices": {
+    "alg": "ES256",
+    "payload": "eyJzY2hlbWEiOjEsImNoYW5uZWwiOiJjaGFpbi10ZXN0IiwicGFja2FnZSI6Im5ldC5lYXN5bWluZXIuYXBwLmNoYWludGVzdCIsInJldmlzaW9uIjoxLCJnZW5lcmF0ZWRfYXQiOjE3OTc4NTY0ODAsIm5vdGljZXMiOlt7ImlkIjoidGVzdC0xMDYwMjciLCJraW5kIjoid2hhdHNfbmV3IiwidGl0bGUiOiJXZWxjb21lIHRvIEVhc3lNaW5lciAxMDYwMjciLCJib2R5IjoiVGhlIG9mZmljaWFsIG5ldHdvcmsgbm90aWZpY2F0aW9uIHN5c3RlbSBpcyBub3cgYWN0aXZlLiIsInJlY29tbWVuZGF0aW9uIjoiIiwiYWN0aW9uIjoibm9uZSIsIm1pbl92ZXJzaW9uX2NvZGUiOjEwNzYxMywibWF4X3ZlcnNpb25fY29kZSI6MjA5OTk5OTk5OSwiaXNzdWVkX2F0IjoxNzk3ODU2NDgwLCJleHBpcmVzX2F0IjoxNzk3OTQyODgwfV19",
+    "signature": "MEQCIH+XtKR4dVs+mlzn8b+POB4VzH7HF6I0rYyhsbBU1eN4AiBCybfoqIqlfs6x5VLFBHvnIKrxSy1jkZmxJTKWE25mKg=="
   }
 }
 ```
